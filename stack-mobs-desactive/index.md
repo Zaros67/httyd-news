@@ -2,6 +2,7 @@
 title: Le mod de stack de mobs est désactivé
 date: 2026-12-01
 description: Le regroupement des mobs ne convenait pas, on revient en arrière.
+cover: cover.jpg
 ---
 
 ## Ce qui change
