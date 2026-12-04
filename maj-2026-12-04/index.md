@@ -1,5 +1,5 @@
 ---
-title: Petite mise à jour : Distant Horizons et un nouveau mod
+title: Petite mise à jour : Distant Horizons et deux nouveaux mods
 date: 2026-12-04
 description: Distant Horizons passe en 3.4.0, Easy Mob Farm arrive et la sécurité bébé devient bien plus costaud.
 cover: cover.jpg
@@ -9,9 +9,10 @@ cover: cover.jpg
 
 Tout se télécharge automatiquement à votre prochaine connexion, vous n'avez rien à faire.
 
-## <span style="color:#FFD27F">Nouveau mod</span>
+## <span style="color:#FFD27F">Nouveaux mods</span>
 
 - **Easy Mob Farm** : de quoi construire des fermes à mobs plus facilement.
+- **Craftable Spawner and Spawn Eggs** : les spawners et les oeufs de spawn deviennent craftables.
 
 ## <span style="color:#FFD27F">Mises à jour</span>
 
