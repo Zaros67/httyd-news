@@ -13,7 +13,6 @@ Tout se télécharge automatiquement à votre prochaine connexion, vous n'avez r
 
 - **Easy Mob Farm** : de quoi construire des fermes à mobs plus facilement.
 - **Craftable Spawner and Spawn Eggs** : les spawners et les oeufs de spawn deviennent craftables.
-- **Just Enough Resources** : dans JEI, voyez ce que les mobs lâchent, avec les pourcentages, et où trouver les minerais.
 - **Just Enough Breeding** : comment faire se reproduire chaque animal.
 - **FastJEI** : JEI se charge plus vite.
 
