@@ -15,7 +15,6 @@ Tout se télécharge automatiquement à votre prochaine connexion, vous n'avez r
 - **Craftable Spawner and Spawn Eggs** : les spawners et les oeufs de spawn deviennent craftables.
 - **Just Enough Resources** : dans JEI, voyez ce que les mobs lâchent, avec les pourcentages, et où trouver les minerais.
 - **Just Enough Breeding** : comment faire se reproduire chaque animal.
-- **JEI Archaeology** : ce que l'on peut trouver en archéologie.
 - **FastJEI** : JEI se charge plus vite.
 
 ## <span style="color:#FFD27F">Mises à jour</span>
