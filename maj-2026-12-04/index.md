@@ -1,5 +1,5 @@
 ---
-title: Petite mise à jour : Distant Horizons et deux nouveaux mods
+title: Petite mise à jour : Distant Horizons et de nouveaux mods
 date: 2026-12-04
 description: Distant Horizons passe en 3.4.0, Easy Mob Farm arrive et la sécurité bébé devient bien plus costaud.
 cover: cover.jpg
@@ -13,6 +13,10 @@ Tout se télécharge automatiquement à votre prochaine connexion, vous n'avez r
 
 - **Easy Mob Farm** : de quoi construire des fermes à mobs plus facilement.
 - **Craftable Spawner and Spawn Eggs** : les spawners et les oeufs de spawn deviennent craftables.
+- **Just Enough Resources** : dans JEI, voyez ce que les mobs lâchent, avec les pourcentages, et où trouver les minerais.
+- **Just Enough Breeding** : comment faire se reproduire chaque animal.
+- **JEI Archaeology** : ce que l'on peut trouver en archéologie.
+- **FastJEI** : JEI se charge plus vite.
 
 ## <span style="color:#FFD27F">Mises à jour</span>
 
