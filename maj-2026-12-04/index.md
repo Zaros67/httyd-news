@@ -1,0 +1,24 @@
+---
+title: Petite mise à jour : Distant Horizons et un nouveau mod
+date: 2026-12-04
+description: Distant Horizons passe en 3.4.0, Easy Mob Farm arrive et la sécurité bébé devient bien plus costaud.
+cover: cover.jpg
+---
+
+## <span style="color:#FFD27F">Ce qui change</span>
+
+Tout se télécharge automatiquement à votre prochaine connexion, vous n'avez rien à faire.
+
+## <span style="color:#FFD27F">Nouveau mod</span>
+
+- **Easy Mob Farm** : de quoi construire des fermes à mobs plus facilement.
+
+## <span style="color:#FFD27F">Mises à jour</span>
+
+- **Distant Horizons** : 3.3.3 vers 3.4.0.
+- **Fodder Fold** : 1.24.0 vers 1.25.0.
+- **Swinging Lanterns** : 2.1.1 vers 2.1.2.
+
+## <span style="color:#FFD27F">Sécurité bébé</span>
+
+Le joueur qui embête les autres reçoit maintenant un coup de foudre, puis un voyage de 1000 blocs de haut. La descente est longue, prenez le temps de réfléchir.
